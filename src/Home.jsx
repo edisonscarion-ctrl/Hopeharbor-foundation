@@ -1,4 +1,4 @@
-import '/home/edson/react project/Hopeharbor-foundation/src/Top.css'
+import './Top.css'
 
 
 function Home(){
