@@ -1,0 +1,38 @@
+.logo{
+    width: 20px;
+    height: 20px;
+    margin-left: auto;
+}
+.logo1{
+    width: 80px;
+    height: 80px;
+}
+.top{
+    width: 99%;
+    height: 100px;
+    background-color: red;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: fixed;
+    top: 0%;
+    
+}
+.browser{
+    background-color: blue;
+    width: 100%;
+    height: 100vh;
+    margin-top: 100px;
+}
+nav{
+      display: flex;
+    flex-direction: column;
+}
+.option{
+    text-decoration: none;
+    margin-right: auto;
+    margin-top: 20px;
+}
+
+
+
