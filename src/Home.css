@@ -1,0 +1,146 @@
+
+
+.test{
+    display: flex;
+    flex-direction: column;
+}
+.homeFirst{
+    margin-top: 0px;
+    width: 100%;
+    height: 740px;
+     background-color: #ffffff; 
+     /* background-color: blue; */
+}
+.test::-webkit-scrollbar{
+    display: none;
+}
+.intro{
+    width: 100%;
+    height: 300px;
+    /* background-color: pink; */
+    background-image: url('./sunrise.png');
+    background-size: contain;
+    margin-top: 100px;
+    text-align: center;
+   
+    align-items: center;
+}
+.intro h1{
+     padding-top: 60px ;
+     margin: 10px 20px;
+     color: #ffffff;
+}
+.details{
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    box-shadow: 5px  6px 5px 5px #ececec;
+    background-color: #ffffff;
+    width: 90%;
+    height: 400px;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    top: -100px;
+    left: 1%;
+}
+.detailData{
+    width: 70%;
+    height: 70px;
+    /* background-color: pink; */
+    margin: 10px auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+    line-height: 1.6;
+}
+.detailData h2{
+    font-size:60px ;
+    color: #049013;
+}
+.detailData p{
+    margin-left: auto;
+}
+.homeSecond{
+    width: 100%;
+    /* height: 700px; */
+    /* background-color: red; */
+}
+.secondText{
+    width: 90%;
+    height: 100px;
+    margin: 10px auto;
+}
+.secondText h3{
+    font-size: 30px;
+}
+.secondImage{
+   width: 90%;
+    height: 250px;
+    margin: 30px auto;
+    /* background-color: blue; */
+    border-radius: 20px;
+    text-align: center;
+   
+}
+#imageA{
+    background-image: url('./imageA.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#imageB{
+    background-image: url('./imageB.jpeg');
+    background-size: cover;
+}
+#imageC{
+    background-image: url('./imageC.jpeg');
+    background-size: cover;
+}
+.secondImage p{
+     padding-top:150px ;
+     color: #ffffff;
+}
+.secondImage h3{
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 1.5rem;
+}
+.homeThird{
+    width: 100%;
+    background-color: #f7f8f4;
+}
+.thirdText{
+    width: 90%;
+    height: 250px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding-left: 20px;
+}
+.thirdText img{
+    width: 50px;
+    height: 50px;
+    padding-top: 20px;
+}
+.thirdText h3{
+    padding-top: 10px;
+}
+
+ol{
+    margin-left: 1px;
+    padding-left: -10px;
+}
+
+.response{
+    width: 90%;
+    margin: 30px auto;
+}
+.response h2{
+    color: #21660b;
+}
+.response p{
+    line-height: 26px;
+}

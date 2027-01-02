@@ -6,9 +6,9 @@ import close from './image101.svg'
 import './Top.css'
 import Home from './Home.jsx'
 import About from './About.jsx'
-// import Contact from './Contact'
-// import Get from './Get'
-// import Outreach from './Outreach'
+import Contact from './Contact.jsx'
+import Get from './Get.jsx'
+import Outreach from './Outreach.jsx'
 
 function Top(){
    const [display,setDisplay]=useState(true)
@@ -28,9 +28,9 @@ function Top(){
    <nav>
     <Link to="/" className="option" onClick={()=>setDisplay(!display)}>Home</Link>
     <Link to="/about" className="option" onClick={()=>setDisplay(!display)}>About</Link>
-     <Link to="/outreach" className="option">Outreach</Link>
-    <Link to="/get" className="option" >Get Involved</Link>
-     <Link to="/contact" className="option">Contact</Link>
+     <Link to="/outreach" className="option" onClick={()=>setDisplay(!display)}>Outreach</Link>
+    <Link to="/get" className="option" onClick={()=>setDisplay(!display)}>Get Involved</Link>
+     <Link to="/contact" className="option" onClick={()=>setDisplay(!display)}>Contact</Link>
     
    </nav>
       </div>
@@ -38,9 +38,9 @@ function Top(){
    <Routes>
      <Route path="/" element={<Home/>} / >
      <Route path="/about" element={<About/>} / >
-      {/* <Route path="/outreach" element={<Outreach/>} / >
+      <Route path="/outreach" element={<Outreach/>} / >
        <Route path="/get" element={<Get/>} / >
-        <Route path="/contact" element={<Contact/>} / > */}
+        <Route path="/contact" element={<Contact/>} / >
    </Routes>
   </BrowserRouter>
  
